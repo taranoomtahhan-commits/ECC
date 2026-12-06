@@ -1,4 +1,4 @@
----
+YAML frontmatter
 paths:
   - "**/*.css"
   - "**/*.scss"
